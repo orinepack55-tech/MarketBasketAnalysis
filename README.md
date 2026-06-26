@@ -1,1 +1,1 @@
-# MarketBasketAnalysis
+Market Basket Analysis Using Apriori is a Machine Learning project that analyzes customer transaction data to identify products frequently purchased together. Using the Apriori algorithm, it generates association rules based on support, confidence, and lift, helping businesses improve product recommendations, cross-selling, and inventory management. Built using Python, Pandas.
